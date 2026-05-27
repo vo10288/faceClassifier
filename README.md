@@ -1,3 +1,5 @@
+![Uploading FACE-CLASSIFIER-3.png…]()
+
 # Face Classifier & Forensic Reporter
 
 Strumento Python per **scansionare una directory di immagini e/o video**, rilevare tutti i visi con **ArcFace** (via InsightFace), raggrupparli per **identità** tramite clustering, e produrre un **report HTML standalone** consultabile in due modalità: *Normale* e *Forensic*.
