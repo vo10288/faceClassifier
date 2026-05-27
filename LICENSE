@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Visi@n
+Copyright (c) 2026 <TUO NOME COMPLETO>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,20 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+-------------------------------------------------------------------------------
+
+NOTA SU DIPENDENZE E MODELLI
+
+La licenza MIT sopra si applica esclusivamente al codice sorgente di questo
+progetto. Le librerie di terze parti utilizzate (InsightFace, ONNX Runtime,
+OpenCV, scikit-learn, Pillow, NumPy) sono distribuite con le proprie licenze
+indipendenti, che restano interamente in vigore.
+
+In particolare, i modelli pre-addestrati di InsightFace (es. "buffalo_l") sono
+distribuiti dagli autori per soli scopi di ricerca non commerciale.
+L'utilizzo di questo software in contesti commerciali richiede la sostituzione
+dei modelli con versioni distribuite sotto licenze appropriate, oppure il
+loro re-training su dataset con diritti acquisiti.
+
+Vedi il README per il disclaimer completo su privacy, GDPR e AI Act.
